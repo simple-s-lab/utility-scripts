@@ -1,0 +1,21 @@
+{
+  "name": "utility-scripts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node parser.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/simple-s-lab/utility-scripts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/simple-s-lab/utility-scripts/issues"
+  },
+  "homepage": "https://github.com/simple-s-lab/utility-scripts#readme"
+}
